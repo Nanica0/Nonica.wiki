@@ -10,4 +10,23 @@ LLVMのバージョンは8.0.xを使用する。
 
 ## LLVMのビルド手順
 
-> todo: 後で書く
+1. GitHubの[LLVM-Projectページ](https://github.com/llvm/llvm-project)からLLVMのソースコードをダウンロードする。
+
+    > 方法は問わない。  
+    > 私はGitHub Desktopアプリケーションを使用して
+    > [File] > [Clone repository...]からダウンロードした。
+
+2. ダウンロードしたリポジトリ上で`llvmorg-8.0.1`のタグを指定してチェックアウトする。
+
+    ```console
+    $ git checkout refs/tags/llvmorg-8.0.1
+    ```
+
+3. Visual Studio 2017を起動する。
+
+    > LLVM 8.0.1のビルドにはVisual Studio 2017のみサポートされている。  
+    > (LLVM公式コミュニティによってビルド可能なことが確認されている)  
+    > Visual Studio 2019などの別のバージョンでは動作確認されていないため注意。  
+    > 私の環境ではVisual Studio 2017 Communityを使用した。
+
+> todo: 後で続きを書く
