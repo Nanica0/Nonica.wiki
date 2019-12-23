@@ -66,3 +66,8 @@ LLVMのバージョンは8.0.xを使用する。
     PATHは`~\CMakeBuilds\[ランダムな文字列]\install\x64-Release\bin`に通す。
 
 上記の手順が全て完了すれば、LLVM 8.0.1を使用する準備が整う。
+
+#### 参考サイト
+
+* [LLVMに実行可能コードの生成をまかせたい - Qiita](https://qiita.com/k2ymg/items/653c5b22b74a091be604)
+* [Overview — LLVM 8 documentation](http://releases.llvm.org/8.0.1/docs/index.html)
